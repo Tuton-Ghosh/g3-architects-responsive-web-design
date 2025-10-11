@@ -136,6 +136,73 @@ main > section{
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive Media Query */
+
+/* Small Device */
+@media screen and (max-width: 576px) {
+    main > section{
+    margin-top: 50px;
+    }
+    .navbar, .nav-links, .teams{
+        flex-direction: column;
+    }
+    .nav-links{
+        align-items: center;
+        font-size: 1.5rem;
+        gap: 1rem;
+    }
+
+    .teams-img{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .our-features{
+        margin: 0 10px;
+        text-align: center;
+    }
+}
+
+/* Medium Device */
+@media screen and (min-width: 576px) and (max-width: 992px) {
+    main > section{
+        margin-top: 50px;
+    }
+    .teams{
+        flex-direction: column;
+    }
+    .our-features{
+        text-align: center;
+        margin: 20px 50px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* Responsive Media Query */
 
 /* Small Device */
